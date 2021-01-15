@@ -22,7 +22,7 @@
  - [GMAPCatcher Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget)
  - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/Configuration-menu)
  - [Compilation](https://github.com/yaapu/FrskyTelemetryScript#compilation)
- - [Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript#hardware-requirements)
+ - [Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript/wiki/Hardware-requirements)
  - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript/wiki/Sound-files-customization)
 
 ### Support and credits
