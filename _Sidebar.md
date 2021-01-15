@@ -20,7 +20,7 @@
  - [Installation on Horus](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios)
  - [Google Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/Offline-Google-Maps-download-and-use)
  - [GMAPCatcher Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget)
- - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript#configuration)
+ - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/Configuration-menu)
  - [Compilation](https://github.com/yaapu/FrskyTelemetryScript#compilation)
  - [Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript#hardware-requirements)
  - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript/wiki/Sound-files-customization)
