@@ -1,0 +1,38 @@
+**Note: requires Horus Widget version >= 1.9.3**
+
+Required software
+- a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
+- the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
+
+Download the offline tiles using MissionPlanner's map prefetch tool
+
+Browse to your location, CTRL + left mouse button to draw the download region
+
+![image](https://user-images.githubusercontent.com/30294218/104741180-26326c80-5749-11eb-98fd-76be1fdb90a8.png)
+
+right mouse button to select the prefetch tool
+
+![image](https://user-images.githubusercontent.com/30294218/104741307-4feb9380-5749-11eb-9166-736d3673bf71.png)
+
+accept 20 as max zoom level (min is 1)
+
+![image](https://user-images.githubusercontent.com/30294218/104741456-87f2d680-5749-11eb-9898-522f075696f2.png)
+
+wait for download to complete, (time depends on the size of the area)
+
+![image](https://user-images.githubusercontent.com/30294218/104741539-a527a500-5749-11eb-8175-9e48ab4816aa.png)
+
+Unzip the resize tool in a temp folder
+
+![image](https://user-images.githubusercontent.com/30294218/104741993-339c2680-574a-11eb-953a-c1f45907e3ab.png)
+
+and launch it
+
+![image](https://user-images.githubusercontent.com/30294218/104742079-4c0c4100-574a-11eb-8144-39b62a54c8bd.png)
+
+source folder will be automatically set to MissionPlanner download folder, user only needs to select the dest folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
+
+Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder before starting the map prefetch tool.
+
+launch the resize tool (unzip it and copy to a temp folder, keep all files in the same folder
+
