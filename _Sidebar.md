@@ -15,7 +15,7 @@
 
 
 ### Installation and configuration
- - [Ardupilot Configuration](https://github.com/yaapu/FrskyTelemetryScript#ardupilot-configuration)
+ - [Ardupilot Configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ardupilot-configuration)
  - [Installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
  - [Installation on Horus](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios)
  - [Google Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/Offline-Google-Maps-download-and-use)
