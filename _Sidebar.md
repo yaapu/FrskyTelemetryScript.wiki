@@ -15,6 +15,7 @@
 
 
 ### Installation and configuration
+ - [Supported Radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-radios)
  - [Ardupilot Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript/wiki/Hardware-requirements)
  - [Ardupilot Configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ardupilot-configuration)
  - [Installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
