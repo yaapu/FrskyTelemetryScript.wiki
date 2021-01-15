@@ -1,7 +1,7 @@
 ### Features
  - [Screen Layout](https://github.com/yaapu/FrskyTelemetryScript#display-layout)
  - [Display GPS coordinates on Taranis radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-display-GPS-coordinates-on-Taranis-radios)
- - [Feature list](https://github.com/yaapu/FrskyTelemetryScript#features)
+ - [Feature list](https://github.com/yaapu/FrskyTelemetryScript/wiki/Features)
  - [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
  - [User selectable frsky sensors](https://github.com/yaapu/FrskyTelemetryScript/wiki/Support-for-user-selected-Frsky-sensors)
  - [Flight modes](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-Flight-Modes)
