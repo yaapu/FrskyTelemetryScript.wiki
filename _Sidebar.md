@@ -5,7 +5,7 @@
  - [Sensor discovery](https://github.com/yaapu/FrskyTelemetryScript/wiki/Telemetry-sensors-discovery)
  - [User selectable frsky sensors](https://github.com/yaapu/FrskyTelemetryScript/wiki/Support-for-user-selected-Frsky-sensors)
  - [Flight modes](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-Flight-Modes)
- - [Voltage sources](https://github.com/yaapu/FrskyTelemetryScript#voltage-sources)
+ - [Voltage sources](https://github.com/yaapu/FrskyTelemetryScript/wiki/Voltage-sources)
  - [Battery configurations](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-battery-configurations)
  - [Airspeed vs Groundspeed](https://github.com/yaapu/FrskyTelemetryScript#airspeed-vs-groundspeed)
  - [Alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
