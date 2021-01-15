@@ -11,6 +11,7 @@
  - [Alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
  - [Telemetry reset](https://github.com/yaapu/FrskyTelemetryScript#telemetry-reset)
  - [Telemetry logging to SD](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors)
+ - [MavToPT support](https://github.com/yaapu/FrskyTelemetryScript/wiki/MavToPT-project-support)
 
 
 ### Installation and configuration
