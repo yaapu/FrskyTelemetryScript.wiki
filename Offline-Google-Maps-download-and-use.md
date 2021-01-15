@@ -1,9 +1,10 @@
 **Note: requires Horus Widget version >= 1.9.3**
 
-Required software
+### Required software
 - a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
 - the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
 
+### Tiles downloading
 Launch MissionPlanner, switch to the "PLAN" tab and download the offline tiles using MissionPlanner's map prefetch tool.
 
 Supported map types are
@@ -28,6 +29,7 @@ wait for download to complete, (time depends on the size of the area)
 
 ![image](https://user-images.githubusercontent.com/30294218/104741539-a527a500-5749-11eb-8175-9e48ab4816aa.png)
 
+### Tiles resizing
 Unzip the resize tool /HORUS/TOOLS/gmapresizetool.zip
 
 ![image](https://user-images.githubusercontent.com/30294218/104741993-339c2680-574a-11eb-953a-c1f45907e3ab.png)
@@ -43,4 +45,18 @@ User needs to select:
 - destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
 
 Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder _C:\ProgramData\Mission Planner\gmapcache\TileDBv3\en\*_ before starting the map prefetch tool.
+
+### Configuration
+
+Once the tiles are copied to the SD card it is necessary to run the Widget Config Tool and enable Google Maps support
+![image](https://user-images.githubusercontent.com/30294218/104747737-28002e00-5751-11eb-8457-3a06d72d4d47.png)
+
+Zoom controls requires selecting a channel as "emulated wheel channel", moving a switch or a slider up/mid/down will control zoom.
+
+As a last step define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view.
+or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
+
+**Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery.**
+
+
 
