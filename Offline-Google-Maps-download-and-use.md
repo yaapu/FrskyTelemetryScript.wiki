@@ -4,7 +4,13 @@ Required software
 - a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
 - the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
 
-Download the offline tiles using MissionPlanner's map prefetch tool
+Launch MissionPlanner, switch to the "PLAN" tab and download the offline tiles using MissionPlanner's map prefetch tool.
+
+Supported map types are
+- GoogleMap
+- GoogleSatelliteMap
+- GoogleHybridMap
+- GoogleTerrainMap
 
 Browse to your location, CTRL + left mouse button to draw the download region
 
@@ -22,17 +28,19 @@ wait for download to complete, (time depends on the size of the area)
 
 ![image](https://user-images.githubusercontent.com/30294218/104741539-a527a500-5749-11eb-8175-9e48ab4816aa.png)
 
-Unzip the resize tool in a temp folder
+Unzip the resize tool /HORUS/TOOLS/gmapresizetool.zip
 
 ![image](https://user-images.githubusercontent.com/30294218/104741993-339c2680-574a-11eb-953a-c1f45907e3ab.png)
 
-and launch it
+and launch gmapresizetool.exe
 
 ![image](https://user-images.githubusercontent.com/30294218/104742079-4c0c4100-574a-11eb-8144-39b62a54c8bd.png)
 
-source folder will be automatically set to MissionPlanner download folder, user only needs to select the dest folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
+User needs to select:
+- map type which has to be the same one used in MissionPlanner
+![image](https://user-images.githubusercontent.com/30294218/104744536-4bc17500-574d-11eb-9f5d-9b28897e0009.png)
+- source folder will be automatically set to MissionPlanner download folder 
+- destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
 
-Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder before starting the map prefetch tool.
-
-launch the resize tool (unzip it and copy to a temp folder, keep all files in the same folder
+Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder _C:\ProgramData\Mission Planner\gmapcache\TileDBv3\en\*_ before starting the map prefetch tool.
 
