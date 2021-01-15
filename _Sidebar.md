@@ -8,7 +8,7 @@
  - [Voltage sources](https://github.com/yaapu/FrskyTelemetryScript/wiki/Voltage-sources)
  - [Battery configurations](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-battery-configurations)
  - [Airspeed vs Groundspeed](https://github.com/yaapu/FrskyTelemetryScript/wiki/airspeed-vs-groundspeed)
- - [Alerts](https://github.com/yaapu/FrskyTelemetryScript#alerts)
+ - [Alerts](https://github.com/yaapu/FrskyTelemetryScript/wiki/Alerts-and-alarms)
  - [Telemetry reset](https://github.com/yaapu/FrskyTelemetryScript#telemetry-reset)
  - [Telemetry logging to SD](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors)
  - [MavToPT support](https://github.com/yaapu/FrskyTelemetryScript/wiki/MavToPT-project-support)
