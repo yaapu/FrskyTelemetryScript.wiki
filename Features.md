@@ -1,5 +1,3 @@
-## Features
-
  - configuration menu, long press [MENU] on Taranis or long press [SYS] on Horus (refer to this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#how-to-access-the-script-configuration-menu-while-in-widget-mode))
  - per model configuration saved in MODELS/yaapu/modelname.cfg on Taranis, SCRIPTS/YAAPU/CFG/modelname.cfg on Horus
  - imperial and metric units for altitude and distance inherited from radio settings
