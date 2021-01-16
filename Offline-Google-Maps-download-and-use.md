@@ -5,7 +5,8 @@
 - the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
 
 ### Tiles downloading
-Launch MissionPlanner, switch to the "PLAN" tab and download the offline tiles using MissionPlanner's map prefetch tool.
+
+Offline Google Maps tiles have to be downloaded using MissionPlanner's maps prefetch tool.
 
 Supported map types are
 - GoogleMap
@@ -13,7 +14,9 @@ Supported map types are
 - GoogleHybridMap
 - GoogleTerrainMap
 
-Browse to your location, CTRL + left mouse button to draw the download region
+Launch MissionPlanner, switch to the "PLAN" tab and navigate to your location.
+
+Use CTRL + left mouse button to draw your download region
 
 ![image](https://user-images.githubusercontent.com/30294218/104741180-26326c80-5749-11eb-98fd-76be1fdb90a8.png)
 
