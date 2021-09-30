@@ -4,11 +4,8 @@ Here you'll find
 - a **Telemetry** script for the Taranis class radios: X9D,QX7 and X-Lite ([changelog](https://github.com/yaapu/FrskyTelemetryScript/raw/master/taranis-changelog.txt))
 - a **Widget** for the Horus class radios: Horus X10/S and X12, Jumper T16 and T18, Radiomaster TX16 and Radioking TX16 ([changelog](https://github.com/yaapu/FrskyTelemetryScript/raw/master/horus-changelog.txt))
 
-**OpenTX 2.3.5 on X9D/X9D+ has a bug in handling the exit key press events: it will always quit the telemetry script!**
-
 **Downloading**
-- **the latest release versions are downloadable from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button**
-- **the latest pre-release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section** 
+- **the latest release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section or from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button** 
 - **the latest dev versions are downloadable from the [clone/download of the DEV branch](https://github.com/yaapu/FrskyTelemetryScript/archive/refs/heads/dev.zip) button** 
 
 
