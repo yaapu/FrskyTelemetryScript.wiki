@@ -27,6 +27,8 @@
  - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript/wiki/Sound-files-customization)
 
 ### Support and credits
+ 
+ - [debug horus widget](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-debug-a-crashed-disabled-widget)
  - [support and troubleshooting](https://github.com/yaapu/FrskyTelemetryScript/wiki/Support-and-troubleshooting)
  - [credits](https://github.com/yaapu/FrskyTelemetryScript/wiki/Credits)
 
