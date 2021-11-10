@@ -1,6 +1,7 @@
 ### Features
  - [CRSF support](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF)
  - [ELRS support](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-ELRS)
+ - [Passthrough protocol specs](https://docs.google.com/spreadsheets/d/1oFv5zSl10wyR0LOcCChDdy9peIRNkbaEBrsHDQ0ZdmE/edit?usp=sharing)
  - [Screen Layout](https://github.com/yaapu/FrskyTelemetryScript/wiki/Screen-layout)
  - [Display GPS coordinates on Taranis radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-display-GPS-coordinates-on-Taranis-radios)
  - [Feature list](https://github.com/yaapu/FrskyTelemetryScript/wiki/Features)
