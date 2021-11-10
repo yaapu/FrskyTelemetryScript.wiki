@@ -5,7 +5,7 @@ The CRSF protocol has been added to ArduPilot starting with version 4.1.x
 
 For Passthrough over **CRSF** please use a recent TBS firmware version, latest firmware tested is 6.10
 
-For passthrough over **ExpressLRS** please use ELRS 2.x or later (this works well with 100:2 rates, 50:2 rates will be supported in a future ardupilot release)
+For passthrough over **ExpressLRS** ELRS 2.x or later is required (this works well with 100:2 rates, 50:2 rates will be supported in a future ardupilot release)
 
 The CRSF/ELRS receiver can be wired to an ArduPilot FC in 2 ways:
 - by using RCIN
