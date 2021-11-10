@@ -1,5 +1,6 @@
 ### Features
- - [CRSF and ExpressLRS support](https://github.com/yaapu/FrskyTelemetryScript/wiki/CRSF-and-ExpressLRS-support)
+ - [CRSF support](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF)
+ - [ELRS support](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-ELRS)
  - [Screen Layout](https://github.com/yaapu/FrskyTelemetryScript/wiki/Screen-layout)
  - [Display GPS coordinates on Taranis radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-display-GPS-coordinates-on-Taranis-radios)
  - [Feature list](https://github.com/yaapu/FrskyTelemetryScript/wiki/Features)
