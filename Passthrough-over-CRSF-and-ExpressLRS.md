@@ -46,3 +46,8 @@ On Taranis class radios
 - R: RSSI/RFMD
 
 ![image](https://user-images.githubusercontent.com/30294218/141123871-51ffc1d0-57b7-4cd9-9615-c5f80eb51b5b.png)
+
+
+# CRSF and Mavlink
+
+please check [this post](https://www.rcgroups.com/forums/showpost.php?p=47897375&postcount=800) by @athertop
