@@ -1,10 +1,13 @@
+
 # Protocol details
 
 The CRSF protocol has been added to ArduPilot starting with version 4.1.x
 
-Like fport CRSF can carry both RC and bidirectional telemetry.
+For Passthrough over **CRSF** please use a recent TBS firmware version, latest firmware tested is 6.10
 
-The CRSF receiver can be wired to an ArduPilot FC in 2 ways:
+For passthrough over **ExpressLRS** please use ELRS 2.x or later (this works well with 100:2 rates, 50:2 rates will be supported in a future ardupilot release)
+
+The CRSF/ELRS receiver can be wired to an ArduPilot FC in 2 ways:
 - by using RCIN
 - by using a serial port with SERIAL_PROTOCOL = 23
 
@@ -14,7 +17,9 @@ CRSF native telemetry is supported by OpenTX/EdgeTX as sensors, so users would n
 
 Passthrough over CRSF adds the same sensors as passthrough over S.Port.
 Please note that native CRSF telemetry will not be disabled by enabling passthrough.
+
 **For CRSF support on Taranis and Horus class radios please use script version 1.9.5 or later**
+**For ELRS support on Taranis and Horus class radios please use script version 1.9.6 or later**
 
 # Installation
 
