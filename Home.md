@@ -13,8 +13,8 @@ Here you'll find
 - a **Widget** for the Horus class radios: Horus X10/S and X12, Jumper T16 and T18, Radiomaster TX16 and Radioking TX16 ([changelog](https://github.com/yaapu/FrskyTelemetryScript/raw/master/horus-changelog.txt))
 
 **Downloading**
-- **the latest release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section or from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button** 
-- **the latest dev versions are downloadable from the [clone/download of the DEV branch](https://github.com/yaapu/FrskyTelemetryScript/archive/refs/heads/dev.zip) button** 
+- **the latest release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section or from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button of the [master branch](https://github.com/yaapu/FrskyTelemetryScript/tree/master)** 
+- **the latest dev versions are downloadable from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/dev.zip) button of the [dev branch](https://github.com/yaapu/FrskyTelemetryScript/tree/dev)** 
 
 
 ![image](https://user-images.githubusercontent.com/30294218/135524984-f732af4a-490b-4ce2-b4dc-9c8bfe1f6d4c.png)
