@@ -4,7 +4,7 @@ Supports:
  - [OpenTX](https://www.open-tx.org)
  - [EdgeTX](http://www.edgetx.org) with Widget version 1.9.6 or later
  - FRSKY S.Port, setup info [here](https://ardupilot.org/copter/docs/common-connecting-sport-fport.html)
- - TBS Crossfire, shortcut to [configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS) and 
+ - TBS Crossfire, setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS)
  - [ExpressLRS](https://www.expresslrs.org/), setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS)
  - [MavToPT](https://github.com/zs6buj/MavlinkToPassthru) project
 
