@@ -1,3 +1,5 @@
+# Protocol details
+
 The CRSF protocol has been added to ArduPilot starting with version 4.1.x
 
 Like fport CRSF can carry both RC and bidirectional telemetry.
@@ -8,6 +10,29 @@ The CRSF receiver can be wired to an ArduPilot FC in 2 ways:
 
 **For telemetry support it requires the usage of a serial port.**
 
-CRSF native telemetry is supported by OpenTX as sensors, so users would normally have to discover and display them on widgets or telemetry pages.
-Passthrough over CRSF adds the same sensors
-This works really well but unfortunately CRSF native telemetry does not support all the telemetry data that passthrough offers.
+CRSF native telemetry is supported by OpenTX/EdgeTX as sensors, so users would normally have to discover and display them on widgets or telemetry pages.
+
+Passthrough over CRSF adds the same sensors as passthrough over S.Port.
+Please note that native CRSF telemetry will not be disabled by enabling passthrough.
+**For CRSF support on Taranis and Horus class radios please use script version 1.9.5 or later**
+
+# Installation
+
+Installation for both Taranis and Horus class radios
+- follow the standard setup instructions for your radio
+- for Taranis radios enter the script config menu (long press [MENU]) and enable CRSF support
+- for Horus radios enter the Widget config menu (long press [SYS] -> Tools -> Yaapu Config) and enable CRSF support
+- enable passthrough over CRSF on ArduPilot by setting RC_OPTIONS = [current value] + 256
+
+# RSSI and link Quality
+
+On Horus class radios the following values will be reported on the top bar:
+- RTP: RQly/TQly/TPWR
+- RS: RSSI/RFMD
+
+![image](https://user-images.githubusercontent.com/30294218/141123096-f6ac19cc-eee3-4c53-9316-0f6fae24677a.png)
+
+On Taranis class radios
+- R: RSSI/RFMD
+
+![image](https://user-images.githubusercontent.com/30294218/141123871-51ffc1d0-57b7-4cd9-9615-c5f80eb51b5b.png)
