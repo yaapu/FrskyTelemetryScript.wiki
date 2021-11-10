@@ -34,6 +34,8 @@ Installation for both Taranis and Horus class radios
 
 # RSSI and link Quality
 
+**Note**:The RSSI value is calculated with the same algo used by ArduPilot so the two should match
+
 On Horus class radios the following values will be reported on the top bar:
 - RTP: RQly/TQly/TPWR
 - RS: RSSI/RFMD
