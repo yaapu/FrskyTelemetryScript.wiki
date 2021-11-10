@@ -19,7 +19,8 @@ Passthrough over CRSF adds the same sensors as passthrough over S.Port.
 Please note that native CRSF telemetry will not be disabled by enabling passthrough.
 
 **For CRSF support on Taranis and Horus class radios please use script version 1.9.5 or later**
-**For ELRS support on Taranis and Horus class radios please use script version 1.9.6 or later**
+
+**For ExpressLRS support on Taranis and Horus class radios please use script version 1.9.6 or later**
 
 # Installation
 
