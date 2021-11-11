@@ -1,7 +1,13 @@
 ## Battery configuration menu
 
 The menu has 5 battery related options
-- battery configuration: parallel,series or independent
+- battery configuration:
+    - parallel
+    - series
+    - dual with alerts on Battery 1
+    - dual with alerts on Battery 2
+    - dual with voltage on Battery 1 and current on Battery 2
+    - dual with voltage on Battery 2 and current on Battery 1
 - battery 1 capacity
 - battery 1 cell count override up to 12s
 - battery 2 capacity
@@ -48,3 +54,15 @@ Both battery voltages are tracked independentely but only battery 1 is monitored
 - battery 2 monitoring is supported with all single battery configurations.
 
 To enable this configuration select "other" as battery wiring.
+
+## Dual battery configuration: voltage alerts on Battery 1 (version 1.9.5 and above)
+
+Both battery voltages and currents are tracked independentely but only battery 1 is monitored by the battery voltage alarm system, 
+
+## Dual battery configuration: voltage alerts on Battery 2 (version 1.9.5 and above)
+
+Both battery voltages and currents are tracked independentely but only battery 2 is monitored by the battery voltage alarm system, 
+
+## Dual battery configuration: voltage alerts on Battery 1, current on battery 2 (version 1.9.5 and above)
+
+## Dual battery configuration: voltage alerts on Battery 2, current on battery 1 (version 1.9.5 and above)
