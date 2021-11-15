@@ -63,6 +63,10 @@ Both battery voltages and currents are tracked independentely but only battery 1
 
 Both battery voltages and currents are tracked independentely but only battery 2 is monitored by the battery voltage alarm system, 
 
-## Dual battery configuration: voltage alerts on Battery 1, current on battery 2 (version 1.9.5 and above)
+## Dual battery configuration: voltage alerts on Battery 1, battery % on battery 2 (version 1.9.5 and above)
 
-## Dual battery configuration: voltage alerts on Battery 2, current on battery 1 (version 1.9.5 and above)
+Both battery voltages and currents are tracked independentely but battery 1 is used for voltage monitoring and battery 2 is used for battery % 
+
+## Dual battery configuration: voltage alerts on Battery 2, battery % on battery 1 (version 1.9.5 and above)
+
+Both battery voltages and currents are tracked independentely but battery 2 is used for voltage monitoring and battery 1 is used for battery % 
