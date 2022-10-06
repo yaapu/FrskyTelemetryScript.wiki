@@ -1,9 +1,8 @@
 This is the home of the Yaapu Telemetry Script project, an [ArduPilot](http://ardupilot.org/ardupilot/index.html) [LUA](https://www.lua.org/about.html) telemetry script for radios running [OpenTX](https://www.open-tx.org/) and [EdgeTX](http://www.edgetx.org)
 
 Supports:
- - [OpenTX](https://www.open-tx.org)
- - [EdgeTX](http://www.edgetx.org) with Widget version 1.9.6 or later
- - [Ethos](https://ethos.frsky-rc.com/) download widget [here](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS) 
+ - [OpenTX](https://www.open-tx.org)/[EdgeTX](http://www.edgetx.org) with version 1.9.6 or later, download [here](https://github.com/yaapu/FrskyTelemetryScript/tree/dev)
+ - [Ethos](https://ethos.frsky-rc.com/) download widget [here](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS), installation instructions [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Ethos)
  - FRSKY S.Port (setup info [here](https://ardupilot.org/copter/docs/common-connecting-sport-fport.html))
  - TBS Crossfire (setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS))
  - [ExpressLRS](https://www.expresslrs.org/) (setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS))
