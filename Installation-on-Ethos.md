@@ -5,6 +5,8 @@ Next copy the radio specific files to your SD card:
 - For X10 and X12 radios copy [ETHOS/X10_X12/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/X10_X12/SD)
 - For X18 radios copy [ETHOS/X12/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/X18/SD)
 
+![image](https://user-images.githubusercontent.com/30294218/194694455-d963e5d9-24c6-4daa-a6d2-f19a18cb69e0.png)
+
 Now you need to add a new Full Screen telemetry widget
 
 Press DISP or the [plus] button
