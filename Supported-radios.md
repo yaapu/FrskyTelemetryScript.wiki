@@ -1,3 +1,4 @@
 - Taranis X9D+, X9D+ 2019 and QX7 on OpenTX 2.2.4 or greater, Jumper TX12
 - X-Lite on OpenTX 2.2.4 or greater (by using the QX7 version)
-- Horus X10 and X12, Jumper T16,T18 and Radiomaster TX16S, Radioking TX16 on OpenTX 2.3.x
+- Horus X10 and X12, Jumper T16,T18 and Radiomaster TX16S, Radioking TX16 on OpenTX/EdgeTx
+- FrSky Tandem X20/X20S and X18 on Ethos OS
