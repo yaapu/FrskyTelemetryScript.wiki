@@ -1,4 +1,8 @@
-**Note: Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. To use either Crossfire or ELRS configuration scripts the widget [needs to be paused]()**
+## CRSF and ELRS support
+
+Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. To use either Crossfire or ELRS configuration scripts the widget [needs to be paused](#how-to-pause-the-widget)
+
+# Installation steps
 
 Copy the contents of the [ETHOS/ALL/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/ALL/SD) folder to the root of your radio SD Card.
 
@@ -62,7 +66,11 @@ You can switch between screens with the scroll wheel, by touch gestures or press
 ![image](https://user-images.githubusercontent.com/30294218/194426198-0da81efa-1022-4f0f-b3de-8cbe3526f744.png)
 
 
-### How to pause the widget to use external protocol configuration scripts (CRSF, ELRS, ...)
+### How to pause the widget
+
+In order to use external LUA protocol configuration scripts the widget needs to be paused.
+
+Pausing will allow external scripts to have exclusive access to the telemetry feed,
 
 Activate the widget context menu by touching the top half of the screen or by pressing the wheel button
 
