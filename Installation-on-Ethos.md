@@ -1,6 +1,6 @@
 ## CRSF and ELRS support
 
-Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. To use either Crossfire or ELRS configuration scripts the widget [needs to be paused](#how-to-pause-the-widget)
+Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. While using Crossfire, ELRS or other lua configuration scripts the widget [needs to be paused](#how-to-pause-the-widget)
 
 # Installation steps
 
@@ -57,6 +57,8 @@ press [RTN] to go back to the main view
 
 ![image](https://user-images.githubusercontent.com/30294218/194425740-319abd9c-3b46-4771-ae12-e6d870c0d712.png)
 
+## Maps setup
+
 To setup the MAPS view do the same procedure to add anoher widget screen, after adding it enter the widget configuration and change the default view
 
 ![image](https://user-images.githubusercontent.com/30294218/194425973-eaf33211-eead-4004-9bb2-adcf37986896.png)
@@ -65,6 +67,12 @@ You can switch between screens with the scroll wheel, by touch gestures or press
 
 ![image](https://user-images.githubusercontent.com/30294218/194426198-0da81efa-1022-4f0f-b3de-8cbe3526f744.png)
 
+
+## Message display
+
+On X20 and X18 radios one can enter the full screen message history by touching the botton status text messages list.
+
+On X10/X12 radios one needs to create a new widget page and select "messages" as screen type.
 
 ### How to pause the widget
 
