@@ -67,6 +67,14 @@ You can switch between screens with the scroll wheel, by touch gestures or press
 
 ![image](https://user-images.githubusercontent.com/30294218/194426198-0da81efa-1022-4f0f-b3de-8cbe3526f744.png)
 
+### Zoom control
+
+Activate the widget context menu by touching the screen or by pressing the wheel button nad select Zoom In/Out
+
+**Note:** On touch enabled devices zoom can be controlled by touching the right top/bottom half of the screen
+
+![image](https://user-images.githubusercontent.com/30294218/197723575-7260734d-87e9-43f9-a12d-dfe5d29f991d.png)
+
 
 ## Message display
 
