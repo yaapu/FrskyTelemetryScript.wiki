@@ -20,7 +20,7 @@ Here you'll find
 
 OpenTX/EdgeTX Color LCD 480x272
 
-![image](https://user-images.githubusercontent.com/30294218/135524984-f732af4a-490b-4ce2-b4dc-9c8bfe1f6d4c.png)
+![image](https://user-images.githubusercontent.com/30294218/198382377-cb48032f-ea5c-4f8d-aa12-f592c1e09358.png)
 
 OpenTX/EdgeTX BW LCD 212x64
 
