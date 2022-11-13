@@ -2,6 +2,10 @@
 
 Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. While using Crossfire, ELRS or other lua configuration scripts the widget [needs to be paused](#how-to-pause-the-widget)
 
+## Expose telemetry as Ethos sources
+
+Starting with version 1.0.0 beta1 the Widget can expose telemetry as LUA Sources, check the docs [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ethos:-exporting-ArduPilot-sensors-as-LUA-Sources)
+
 # Installation steps
 
 Copy the contents of the [ETHOS/ALL/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/ALL/SD) folder to the root of your radio SD Card.
