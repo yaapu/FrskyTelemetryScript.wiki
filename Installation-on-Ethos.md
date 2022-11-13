@@ -103,7 +103,9 @@ To get the widget back to normal simply access the context menu again
 ![image](https://user-images.githubusercontent.com/30294218/197415717-7070c872-468d-4fc8-b7f0-068211934a38.png)
 
 
+### Using ArduPilot telemetry as sources on Ethos
 
+please follow this [procedure](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ethos:-exporting-ArduPilot-sensors-as-LUA-Sources)
 
 
 
