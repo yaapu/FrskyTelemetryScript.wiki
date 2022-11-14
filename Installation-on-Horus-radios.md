@@ -1,5 +1,11 @@
 ## requires widget version 2.x.x, for 1.9.x versions check [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios-for-widget-version-up-to-1.9.6)
 
+### Updating to a newer version
+
+simply overwrite the old version with the new one
+
+**Note: if coming from version 1.9.x please copy your model cfg file from /SCRIPTS/YAAPU/CFG/ to the new path /WIDGETS/yaapu/cfg/**
+
 ### Steps for a proper installation
 * flash your radio to the latest OpenTX/EdgeTX release
 * enable lua support by checking the relevant options prior to flashing your radio with Companion
