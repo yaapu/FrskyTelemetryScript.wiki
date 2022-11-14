@@ -2,7 +2,7 @@
 
 ### Required software
 - a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
-- the google map tiles resize tool /HORUS/TOOLS/gmapresizetool.zip
+- the google map tiles resize tool [gmapresizetool.zip](https://github.com/yaapu/FrskyTelemetryScript/blob/master/TOOLS/gmapresizetool.zip)
 
 ### Tiles downloading
 
