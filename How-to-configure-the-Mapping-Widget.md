@@ -1,3 +1,4 @@
+requires widget version 2.0.0, for versions up to 1.9.6 please check [here]()
 ![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
 
 **Note: tiles downloading and resizing is much simpler now please follow the wiki instructions**
