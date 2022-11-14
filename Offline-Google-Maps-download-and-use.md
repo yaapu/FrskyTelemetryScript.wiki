@@ -1,4 +1,4 @@
-**Note: requires Horus Widget version >= 1.9.3**
+## requires widget version 1.9.3 or later
 
 ### Required software
 - a recent version of [MissionPlanner](https://ardupilot.org/planner/docs/mission-planner-installation.html)
@@ -45,7 +45,12 @@ User needs to select:
 - map type which has to be the same one used in MissionPlanner
 ![image](https://user-images.githubusercontent.com/30294218/104744536-4bc17500-574d-11eb-9f5d-9b28897e0009.png)
 - source folder will be automatically set to MissionPlanner download folder 
-- destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later.
+- destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later, please read the notes below!
+
+**Destination folder details:**
+- for Ethos use /bitmaps/yaapu/maps
+- for Horus Widget up to version 1.9.6 use /SCRIPTS/yaapu/images/maps
+- for Horus Widget version 2.0.0 or later use /WIDGETS/yaapu/images/maps
 
 Note: The resize tool will resize all tiles found in MissionPlanner offline cache, if there are tiles that should not be resized and transfered to the SD card it is necessary to clear the download folder _C:\ProgramData\Mission Planner\gmapcache\TileDBv3\en\*_ before starting the map prefetch tool.
 
