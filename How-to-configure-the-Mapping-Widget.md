@@ -1,4 +1,5 @@
-requires widget version 2.0.0, for versions up to 1.9.6 please check [here]()
+## requires widget version 2.0.0, for versions up to 1.9.6 please check [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget-for-versions-up-to-1.9.6)
+
 ![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
 
 **Note: tiles downloading and resizing is much simpler now please follow the wiki instructions**
@@ -60,15 +61,15 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 Example **without** the 'Use different folder per map service' option checked:
 
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-2/*` to `/IMAGES/yaapu/maps/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/-1/*` to `/IMAGES/yaapu/maps/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/sat_tiles/0/*` to `/IMAGES/yaapu/maps/sat_tiles/0/*`
 
 Example **with** the 'Use different folder per map service' option checked:
 
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-2/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/-1/*`
-- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/SCRIPTS/YAAPU/MAPS/sat_tiles/0/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-2/*` to `/IMAGES/yaapu/maps/sat_tiles/-2/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/-1/*` to `/IMAGES/yaapu/maps/sat_tiles/-1/*`
+- copy `%UserProfile%/.GMapCatcher/100x100/Nokia/sat_tiles/0/*` to `/IMAGES/yaapu/maps/sat_tiles/0/*`
 
 folder structure should be something like
 
