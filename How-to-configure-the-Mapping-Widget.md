@@ -55,7 +55,7 @@ The GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/
 
 ![image](https://user-images.githubusercontent.com/30294218/66034442-8926d280-e509-11e9-946c-79ba9f9ee7fd.png)
 
-- go to the download folder `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` and copy the required zoom level folders ( in this example 0,-1 and -2) to your sd card `/SCRIPTS/YAAPU/MAPS/sat_tiles.`
+- go to the download folder `"%UserProfile%/.GMapCatcher/100x100/sat_tiles/*"` and copy the required zoom level folders ( in this example 0,-1 and -2) to your sd card `/IMAGES/yaapu/maps/sat_tiles.`
 
 **Note** if you selected the option 'Use different folder per map service' in the mapping provider [settings page](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme) folder structure is slightly different.
 
