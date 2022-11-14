@@ -5,7 +5,11 @@
 
 simply overwrite the old version with the new one
 
-**Note: if coming from version 1.9.x please copy all model cfg files from /SCRIPTS/YAAPU/CFG/ to the new path /WIDGETS/yaapu/cfg/**
+**Note: if coming from version 1.9.x**
+* copy all model cfg files from /SCRIPTS/YAAPU/CFG/ to /WIDGETS/yaapu/cfg/
+* move sound files from /SOUNDS/yaapu0/ to /WIDGETS/yaapu/sounds
+* move map tiles from /SCRIPTS/YAAPU/IMAGES/maps to /WIDGETS/yaapu/maps
+
 
 ### Steps for a proper installation
 * flash your radio to the latest OpenTX/EdgeTX release
