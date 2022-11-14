@@ -47,7 +47,7 @@ User needs to select:
 - source folder will be automatically set to MissionPlanner download folder 
 - destination folder which can be the root of the SD card (if mounted) or a temp folder to be eventually copied to the SD card later, please read the notes below!
 
-**Destination folder details:**
+**Note: please double check your map tiles path:**
 - for Ethos use /bitmaps/yaapu/maps
 - for Horus Widget up to version 1.9.6 use /SCRIPTS/yaapu/images/maps
 - for Horus Widget version 2.0.0 or later use /WIDGETS/yaapu/images/maps
