@@ -44,6 +44,9 @@ The correct folder structure of your SD card should be like
 - /WIDGETS/yaapu/sounds/de
 - /IMAGES/yaapu/maps
 
+![image](https://user-images.githubusercontent.com/30294218/201855062-2bfca6bc-9195-4c95-beb2-b99dd4946c41.png)
+
+
 #### Enable OpenTX sensor logging to SD card (optional)
 
 Logging of sensor data (GPS for instance) to your SD card is possible by using the built in OpenTX logging facilitiy, check this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-enable-OpenTX-logging-for-GPS-and-Yaapu-Exported-Sensors) to setup your system. 
