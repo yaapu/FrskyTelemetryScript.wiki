@@ -1,6 +1,6 @@
 ## requires widget version 2.0.0, for versions up to 1.9.6 please check [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget-for-versions-up-to-1.9.6)
 
-![image](https://user-images.githubusercontent.com/30294218/65993331-4a553600-e491-11e9-94c5-acd237ef4455.png)
+![image](https://user-images.githubusercontent.com/30294218/201855447-308d0cb4-e65b-4e58-b984-70516eaa2d48.png)
 
 **Note: tiles downloading and resizing is much simpler now please follow the wiki instructions**
 
@@ -73,7 +73,7 @@ Example **with** the 'Use different folder per map service' option checked:
 
 folder structure should be something like
 
-![image](https://user-images.githubusercontent.com/30294218/65996652-1c272480-e498-11e9-90ec-28509b88dd3f.png)
+![image](https://user-images.githubusercontent.com/30294218/201855252-2adcb9bf-9e7b-41a9-898e-54ed877dac35.png)
 
 - power cycle the radio
 
