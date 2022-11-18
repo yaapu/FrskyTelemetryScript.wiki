@@ -33,8 +33,13 @@ What you'll need:
 
 - Run GMapCatcher (More information in the GMapCatcher [User Wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md))
 - GMapCatcher starts in "Offline" mode at zoom level 15. No tiles will be shown. Don't worry, we will fix that later.
-- Select a mapping provider, the default is Nokia Satellite (Here maps) a good alternative is Virtual Earth Satellite (bing maps).
+- Select a mapping provider, a good one is Virtual Earth Satellite (Bing Maps).
 To switch provider follow the offical [GMapCatcher wiki](https://github.com/heldersepu/GMapCatcher/blob/wiki/User_Guide.md#change-theme)
+
+![image](https://user-images.githubusercontent.com/30294218/202640967-0253cccb-cf86-4ec0-8d21-4d29b5261ef3.png)
+
+![image](https://user-images.githubusercontent.com/30294218/202641383-e019b66f-3406-42c1-96e1-24d9866f312a.png)
+
 - Assuming you'll use zoom levels -2,-1 and 0, do all the searching after setting the zoom level to 1, this will not download tiles for higher zoom levels (0,-1,-2) that you'll use for the widget. If you'd like to use lower zoom levels simply do the searching at 1 level lower than the one you'll use to fly.
 - Enter your flying site location in the box. You can just enter the site's GPS coordinates and hit okay, or enter a location's name like "Old Settlers Park", or an address. 
 - Uncheck the "Offline"box to allow tiles to be downloaded as you browse, and the map shown.
