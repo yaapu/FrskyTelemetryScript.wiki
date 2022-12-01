@@ -1,22 +1,21 @@
-This is the home of the Yaapu Telemetry Script project, an [ArduPilot](http://ardupilot.org/ardupilot/index.html) [LUA](https://www.lua.org/about.html) telemetry script for radios running [OpenTX](https://www.open-tx.org/), [EdgeTX](http://www.edgetx.org) and [Ethos](https://ethos.frsky-rc.com/)
+
+# Yaapu Telemetry Script and Widget
+
+This is the home of the Yaapu Telemetry Script project, an [ArduPilot](http://ardupilot.org/ardupilot/index.html) [LUA](https://www.lua.org/about.html) telemetry script for radios running [OpenTX](https://www.open-tx.org/) and [EdgeTX](http://www.edgetx.org)
 
 Supports:
- - [OpenTX](https://www.open-tx.org)/[EdgeTX](http://www.edgetx.org) 2.3.8 or later with version 2.0.0 or later, download [here](https://github.com/yaapu/FrskyTelemetryScript/tree/master)
- - [Ethos](https://ethos.frsky-rc.com/) download widget [here](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS), installation instructions [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Ethos)
+ - [OpenTX](https://www.open-tx.org) 2.3.8 or later
+ - [EdgeTX](http://www.edgetx.org) version 2.7 or later with Widget [version 2.0.0 or later](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip)
+ - [Ethos](https://ethos.frsky-rc.com/) 1.4 or later, download widget [here](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS) 
  - FRSKY S.Port (setup info [here](https://ardupilot.org/copter/docs/common-connecting-sport-fport.html))
  - TBS Crossfire (setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS))
  - [ExpressLRS](https://www.expresslrs.org/) (setup info [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS))
- - [MavToPT](https://github.com/zs6buj/MavlinkToPassthru) project by Eric Stockenstrom
-
-Here you'll find
-- a **Telemetry** script for the Taranis class radios: X9D,QX7 and X-Lite ([changelog](https://github.com/yaapu/FrskyTelemetryScript/raw/master/taranis-changelog.txt))
-- a **Widget** for the Horus class radios: Horus X10/S and X12, Jumper T16 and T18, Radiomaster TX16 and Radioking TX16 ([changelog](https://github.com/yaapu/FrskyTelemetryScript/raw/master/horus-changelog.txt))
+ - [MavToPT](https://github.com/zs6buj/MavlinkToPassthru) project
 
 **Downloading**
-- **the latest release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section or from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button of the [master branch](https://github.com/yaapu/FrskyTelemetryScript/tree/master)** 
-- **the latest dev versions are downloadable from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/dev.zip) button of the [dev branch](https://github.com/yaapu/FrskyTelemetryScript/tree/dev)** 
-
-# Some screenshots
+- **the latest release versions are downloadable from the [releases](https://github.com/yaapu/FrskyTelemetryScript/releases) section** 
+- **the latest versions are downloadable from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/master.zip) button of the [master branch](https://github.com/yaapu/FrskyTelemetryScript/tree/master)** 
+- **the latest dev/experimental versions are downloadable from the [clone/download](https://github.com/yaapu/FrskyTelemetryScript/archive/dev.zip) button of the [dev branch](https://github.com/yaapu/FrskyTelemetryScript/tree/dev)** 
 
 OpenTX/EdgeTX Color LCD 480x272
 
@@ -27,6 +26,7 @@ OpenTX/EdgeTX Color LCD 480x272
 ![image](https://user-images.githubusercontent.com/30294218/204914982-1040ff20-c5e8-419e-aeee-fff2a6b20bc2.png)
 
 ![image](https://user-images.githubusercontent.com/30294218/204915278-1beee89d-ca49-4568-a0a5-742292c7e6cb.png)
+
 
 OpenTX/EdgeTX BW LCD 212x64
 
@@ -47,3 +47,14 @@ Ethos Color LCD 480x320 (X18)
 Ethos Color LCD 800x480 (X20)
 
 ![Ethos X20](https://user-images.githubusercontent.com/30294218/194421598-be8c3dbd-9ac4-494a-bad9-9bd668f105ce.png)
+
+
+
+
+## Donation
+
+This project is free and will always be.
+
+If you like it you can support it by making a donation!
+
+[![donate](https://user-images.githubusercontent.com/30294218/61724877-16fa7a80-ad6f-11e9-80de-9771e0b820ae.png)](https://paypal.me/yaapu)
