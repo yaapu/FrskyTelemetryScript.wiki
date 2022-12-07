@@ -16,7 +16,7 @@ The menu has 5 battery related options
 ## Cell Count Detection
 
 The script tries to autodetect each pack cell count by monitoring the maximum voltage.
-If autodetection fails it's possible to individually override cell count in the configuration menu up to 12s.
+If autodetection fails it's possible to individually override cell count in the configuration menu up to 16s.
 
 ## Support for pack voltage above 51V (version 1.8.0 and above)
 
