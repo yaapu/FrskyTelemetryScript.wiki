@@ -1,9 +1,9 @@
-The frsky passthrough telemetry library can send on the radio link only 1 speed value.
-Where it picks that speed value depends on arduplane configuration.
+The frsky passthrough telemetry library will send airspeed by default if available, either true or estimated.
 
-- ARSPD_TYPE > 0 : an airspeed sensor has been enabled in arduplane.
-The telemetry library will try to use airspeed even if the sensor is unhealthy, if it’s unhealty the reported speed will be 0, with a healthy airspeed sensor the reported speed will be actual airspeed.
+The scripts/widgets can show **both airspeed and groundspeed at the same time** provided the FRSKY_OPTIONS bit 0 is set to 1
 
-- ARSPD_TYPE = 0 : no airspeed sensor defined in arduplane. The telemetry library will always send groundspeed (gps)
+_Note: if you can't find the parameter then your ArdUpilot version is too old and won't have the option to send both values._
 
-To recap: the script has no control and simply displays what arduplane is sending based on airspeed sensor configuration.
+![image](https://user-images.githubusercontent.com/30294218/206052327-73ffe35b-7341-4230-8229-eaa4bef3fb46.png)
+
+![image](https://user-images.githubusercontent.com/30294218/206053783-758b1f83-6c46-4bd6-bddb-8caf25a17337.png)
