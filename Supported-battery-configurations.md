@@ -20,7 +20,7 @@ If autodetection fails it's possible to individually override cell count in the 
 
 ## Support for pack voltage above 51V (version 1.8.0 and above)
 
-To support a battery with a voltage higher than 51V it is necessary to override cell count to 12s for that battery.
+To support a battery with a voltage higher than 51V it is necessary to override cell count to 12s or higher for that battery.
 
 Note: this is supported only for single, dual independent or dual parallel batteries configurations.
 
