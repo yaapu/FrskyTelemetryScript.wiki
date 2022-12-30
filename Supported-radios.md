@@ -1,4 +1,7 @@
-- Taranis X9D+, X9D+ 2019 and QX7 on OpenTX 2.2.4 or greater, Jumper TX12
-- X-Lite on OpenTX 2.2.4 or greater (by using the QX7 version)
-- Horus X10 and X12, Jumper T16,T18 and Radiomaster TX16S, Radioking TX16 on OpenTX/EdgeTx
-- FrSky Tandem X20/X20S and X18 on Ethos OS
+- 128x64 bw LCD radios running OpenTX/EdgeTX such as FrSKY QX7, X-Lite and X9-Lite, Jumper T-Pro and TX12, Radiomaster Boxer, Zorro and TX12
+- 212x64 bw LCD radios running OpenTX/EdgeTX such as FrSKY Taranis X9D+, X9D+ 2019, X9E
+- 480x272 color LCD radios running OpenTX/EdgeTX such as FrSKY Horus X10 and X12, Jumper T16 and T18, Radiomaster TX16S, Radioking TX16
+- 320x480 color LCD radios running OpenTX/EdgeTX such as FlySKY NV14 and EL18 (soon to be supported)
+- 480x272 color LCD radios running Ethos such as FrSKY Horus X10 and X12
+- 480x320 color LCD radios running Ethos such as FrSKY X18
+- 800x480 color LCD radios running Ethos such as FrSKY X20, X20S and X20HD
