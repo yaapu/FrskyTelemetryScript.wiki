@@ -9,9 +9,9 @@ The menu has 5 battery related options
     - dual with voltage on Battery 1 and current on Battery 2
     - dual with voltage on Battery 2 and current on Battery 1
 - battery 1 capacity
-- battery 1 cell count override up to 12s
+- battery 1 cell count override up to 16s
 - battery 2 capacity
-- battery 2 cell count override up to 12s
+- battery 2 cell count override up to 16s
 
 ## Cell Count Detection
 
