@@ -1,6 +1,6 @@
 ## requires widget version 2.0.0, for versions up to 1.9.6 please check [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget-for-versions-up-to-1.9.6)
 
-![image](https://user-images.githubusercontent.com/30294218/201855447-308d0cb4-e65b-4e58-b984-70516eaa2d48.png)
+![image](https://user-images.githubusercontent.com/30294218/210092712-d799b734-eb02-481a-9609-73b85d84e024.png)
 
 **Note: tiles downloading and resizing is much simpler now please follow the wiki instructions**
 
@@ -27,7 +27,7 @@ The only limit is the size of the SD card.
 
 ### Required software
 What you'll need:
-- Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases/download/yaapu-0.8.1.0/GMapCatcher-0.8.1.0.exe) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
+- Custom [gmapcacther](https://github.com/yaapu/GMapCatcher/releases) for Yaapu Maaping Widgets with integrated tiles resizing to 100x100
 
 ### Detailed configuration steps
 
