@@ -1,4 +1,4 @@
-- 128x64 bw LCD radios running OpenTX/EdgeTX such as FrSKY QX7, X-Lite and X9-Lite, Jumper T-Pro and TX12, Radiomaster Boxer, Zorro and TX12
+- 128x64 bw LCD radios running OpenTX/EdgeTX such as FrSKY QX7, X-Lite and X9-Lite, Jumper T-Pro and TX12, Radiomaster Boxer, Zorro and TX12, TBS Tango 2
 - 212x64 bw LCD radios running OpenTX/EdgeTX such as FrSKY Taranis X9D+, X9D+ 2019, X9E
 - 480x272 color LCD radios running OpenTX/EdgeTX such as FrSKY Horus X10 and X12, Jumper T16 and T18, Radiomaster TX16S, Radioking TX16
 - 320x480 color LCD radios running OpenTX/EdgeTX such as FlySKY NV14 and EL18 (soon to be supported)
