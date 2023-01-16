@@ -7,7 +7,7 @@ For more info on configuring ArduPilot for CRSF please check the [ArduPilot Wiki
 
 For Passthrough over **CRSF** please use a recent TBS firmware version, latest firmware tested is 6.19 (10/2022)
 
-For passthrough over **ExpressLRS** ELRS 2.x or later is required. Ardupiot 4.1.x requires a packet to telemetry ratio of 50 or higher, whilst Ardupilot 4.2 supports a packet to telemetry rate of 25 or higher. The following tables lists some of the supported rates, higher packet rates work just as well provided the telemetry rate is selected according to the above 
+For passthrough over **ExpressLRS** ELRS 2.x or later is required. Ardupiot 4.1.x requires a packet to telemetry ratio of 50 or higher, whilst Ardupilot 4.2 or newer supports a packet to telemetry rate of 25 or higher. The following tables lists some of the supported rates, higher packet rates work just as well provided the telemetry rate is selected according to the above 
 
 |ELRS packet rate| ELRS telemetry ratio|supported by ardupilot|
 |---|---|---|
