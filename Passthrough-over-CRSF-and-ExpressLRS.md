@@ -11,12 +11,12 @@ For passthrough over **ExpressLRS** ELRS 2.x or later is required. Ardupiot 4.1.
 
 |ELRS packet rate| ELRS telemetry ratio|supported by ardupilot|
 |---|---|---|
-|50|1:2|4.2|
-|100|1:2|4.1,4.2|
-|100|1:4|4.2|
-|200|1:2|4.1,4.2|
-|200|1:4|4.1,4.2|
-|200|1:8|4.2|
+|50|1:2|4.2 or newer|
+|100|1:2|4.1 or newer|
+|100|1:4|4.2 or newer|
+|200|1:2|4.1 or newer|
+|200|1:4|4.1 or newer|
+|200|1:8|4.2 or newer|
 
 
 The CRSF/ELRS receiver can be wired to an ArduPilot FC in 2 ways:
