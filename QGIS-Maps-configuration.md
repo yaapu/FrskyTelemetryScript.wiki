@@ -25,7 +25,14 @@ Now we need to set the project coordinate reference system (CRS) to WGS84 [EPSG:
 
 Now go to the region you want to download.
 
+Note: you can search a location by name using the GeoCoding plugin
+
+![image](https://user-images.githubusercontent.com/30294218/213575443-74fd3aa0-162f-4ddd-9eaf-8868e57a413a.png)
+![image](https://user-images.githubusercontent.com/30294218/213575694-a5a7713c-1d08-4644-85a0-a0196924d6ba.png)
+
+
 Open the *Processing Toolbox* and search for the *Generate XYZ tiles (Directory)* tool.
+
 ![Processing toolbox](https://user-images.githubusercontent.com/13320790/213546267-daad1950-ba8b-4120-82f2-a034ab35817a.png)
 
 You will have to provide the extent. For this click on the ... button either choose *Use Map Canvas Extent* to download everything thats on screen or *Draw on Canvas* to do exacty that. Input the minimum and maximum zoom levels you need (I recommend 18-20). There is no point in having zoom levels higher than 20, since the maps are not that high resolution and dowloading would take a long time. Change the *Tile Format* to JPG and the *Tile width* and *Tile height* to 100. Provide an output directory (create a new one, or set it to /IMAGES/yaapu/maps/qgis_default/ on your SD card) and optionally save the *Output html* to view the area you downloaded in a browser (you don't need this for the script). Finally click *Run* to generate the tiles.
