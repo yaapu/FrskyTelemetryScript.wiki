@@ -21,4 +21,5 @@
  - [Frsky](https://www.frsky-rc.com/) (Taranis X9D 2019 sponsor)
  - [Radiomaster](https://www.radiomasterrc.com/) (TX16S sponsor)
  - [TBS](https://www.team-blacksheep.com) (Crossfire version sponsor)
+ - [FlySKY](https://www.flysky-cn.com/) (El18 version sponsor)
  - Craft&Theory for the passthrough protocol
