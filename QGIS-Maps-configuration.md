@@ -48,7 +48,7 @@ If you saved the maps somewhere else than directly to the SD card, copy the zoom
 Select QGIS as the map provider on the script configuration menu and provide your zoom levels.
 ![Script config](https://discuss.ardupilot.org/uploads/default/original/3X/6/6/667a761d104be5102d5a79e767ef4f50059d73c3.png)
 
-### Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery.
+### Please make sure you have a valid GPS sensor in OpenTX/EdgeTX telemetry page, if not please do a sensor discovery! If you run into issues with your GPS sensor delete all your sensors and rediscover them from scratch!
 
 ## For advanced users
 
@@ -56,5 +56,4 @@ You can download multiple regions at once (leave it overnight for larger downloa
 
 Instead of online map services you can also provide your own georeferenced map (e.g. a geotiff) and you can even use overlapping layers to eg. draw no fly zones on the map.
 
-### Please make sure you have a valid GPS sensor in OpenTX/EdgeTX telemetry page, if not please do a sensor discovery! If you run into issues with your GPS sensor delete all your sensors and rediscover them from scratch!
 
