@@ -95,4 +95,4 @@ The final steps are:
 - define a screen toggle channel in the widget config menu, low is message history, mid is main screen, high is map view.
 - or assign page 5 to a widget screen the same way as 2 is used for message history, see [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget) for more info.
 
-### Please make sure you have a valid GPS sensor in OpenTX telemetry page, if not please do a sensor discovery.
+### Please make sure you have a valid GPS sensor in OpenTX/EdgeTX telemetry page, if not please do a sensor discovery! If you run into issues with your GPS sensor delete all your sensors and rediscover them from scratch!
