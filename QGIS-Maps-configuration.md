@@ -55,3 +55,6 @@ Select QGIS as the map provider on the script configuration menu and provide you
 You can download multiple regions at once (leave it overnight for larger downloads) if you run the *Generate XYZ tiles (Directory)* tool as a batch process. Just provide the different extents you need and make sure to have all other settings the same (including the output directory).
 
 Instead of online map services you can also provide your own georeferenced map (e.g. a geotiff) and you can even use overlapping layers to eg. draw no fly zones on the map.
+
+### Please make sure you have a valid GPS sensor in OpenTX/EdgeTX telemetry page, if not please do a sensor discovery! If you run into issues with your GPS sensor delete all your sensors and rediscover them from scratch!
+
