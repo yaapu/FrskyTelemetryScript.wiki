@@ -8,7 +8,7 @@ Copy the contents of the [OTX_ETX/bw_common/SD](https://github.com/yaapu/FrskyTe
 
 Next copy the radio specific files. Based on your radio LCD resolution copy the contents of the relevant [/OTX_ETX/resolution/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/) folder to your radio SD Card.
 
-**Note: to find the correct resolution for your radio check the [Readme.md](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/readme.md) file**
+**Note: to find the correct resolution for your radio check the [Readme.md](https://github.com/yaapu/FrskyTelemetryScript/blob/master/OTX_ETX/README.md) file**
 
 * go to the telemetry page on your radio and assign yaapu9 or yaapu7 to a telemetry screen of type "script", more info [here](http://ardupilot.org/copter/docs/common-frsky-telemetry.html#assigning-a-display-script-to-a-screen)
 
