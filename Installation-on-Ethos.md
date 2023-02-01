@@ -4,7 +4,7 @@ Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. While using Cr
 
 ## Expose telemetry as Ethos sources
 
-Starting with version 1.0.0 beta1 the Widget can expose telemetry as LUA Sources, check the docs [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/Ethos:-exporting-ArduPilot-sensors-as-LUA-Sources)
+Starting with version 1.0.0 beta1 the Widget can expose telemetry as LUA Sources, check the docs [here](https://github.com/yaapu/FrskyTelemetryScript/wiki/exporting-ArduPilot-sensors-as-LUA-Sources-on-ethos)
 
 # Installation steps
 
