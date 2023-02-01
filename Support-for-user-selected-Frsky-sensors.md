@@ -32,6 +32,7 @@ Sensors are defined in a lua file in the \MODELS\yaapu\ folder.
 
 The script looks for a file with the same name of the configuration file but ending in _sensors.lua.
 If the config file is modelname.cfg the lua file has to named modelname_sensors.lua.
+On color lcd radios a second sensor configuration file is used for the right panel (when enabled), name of the file should be modelname_right_sensors.lua where modelname is the name of your model just like the .cfg file.
 
 File syntax is quite easy
 
