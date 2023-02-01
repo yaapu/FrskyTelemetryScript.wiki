@@ -1,8 +1,9 @@
-![X10 menu](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10menu.png)
+![x10menu](https://user-images.githubusercontent.com/30294218/215982590-ab0b68cd-4111-4ae1-a499-2c6767fd05e2.png)
 
-![X9D menu](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x9dmenupag1.png)
+![x9dmenupag1](https://user-images.githubusercontent.com/30294218/215982732-4846f3f7-d83e-446b-9266-4801bd512e0b.png)
 
-![X7 menu](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x7menupag1.png)
+
+![x7menupag1](https://user-images.githubusercontent.com/30294218/215982768-a062447f-b3c7-4b38-b2b0-b590400f2633.png)
 
 Complete menu options list:
 - voice language: english, italian, french and german
