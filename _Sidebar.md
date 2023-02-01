@@ -17,8 +17,8 @@
 
 ### Installation and configuration
  - [Supported Radios](https://github.com/yaapu/FrskyTelemetryScript/wiki/Supported-radios)
- - [Installation on Taranis](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
- - [Installation on Horus](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios)
+ - [Installation on BW LCD radios running OTX/ETX](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Taranis-radios)
+ - [Installation on Color LCD radios running OTX/ETX](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Horus-radios)
  - [Installation on Ethos](https://github.com/yaapu/FrskyTelemetryScript/wiki/Installation-on-Ethos)
  - [CRSF and ExpressLRS support](https://github.com/yaapu/FrskyTelemetryScript/wiki/Passthrough-over-CRSF-and-ExpressLRS)
  - [Ardupilot Hardware requirements](https://github.com/yaapu/FrskyTelemetryScript/wiki/Hardware-requirements)
