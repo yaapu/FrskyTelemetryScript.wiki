@@ -1,5 +1,5 @@
-![X12](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10displayinfo.png)
+![x10displayinfo](https://user-images.githubusercontent.com/30294218/215998742-159161fb-d4b2-485f-b466-81c6cfeb79df.png)
 
-![X9D](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x9displayinfo.png)
+![x9displayinfo](https://user-images.githubusercontent.com/30294218/215998774-cc720c7c-b30b-4cfc-907f-ae25cb461dd2.png)
 
-![QX7](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x7displayinfo.png)
+![x7displayinfo](https://user-images.githubusercontent.com/30294218/215998816-4d097f80-2cee-4b67-82fd-24360922bd58.png)
