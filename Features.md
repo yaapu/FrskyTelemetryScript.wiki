@@ -43,11 +43,13 @@
  - capacity ovveride for battery 1 and 2
  - tracking of min/max values for battery/cell voltage, current, altitude, ground and vertical speed, short press [MENU] on Taranis or [SYS] on Horus to display them, an up pointing arrow will indicate max values whereas a down pointing arrow will indicate min values (in Widget mode follow this [guide](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-run-the-Yaapu-script-on-X10-and-X12-as-a-Widget#optional-steps))
  
- ![X10 minmax](https://github.com/yaapu/FrskyTelemetryScript/raw/master/HORUS/IMAGES/x10minmax.png)
- 
- ![X9D minmax](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x9dminmax.png)
- 
- ![X7 minmax](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/x7minmax.png)
+![x10minmax](https://user-images.githubusercontent.com/30294218/215983041-b149b293-c8af-4a63-a6d7-86b7e080849a.png)
+
+
+![x9dminmax](https://user-images.githubusercontent.com/30294218/215983006-79ce950c-517e-48a7-9e52-456aa2ac671a.png)
+
+![x7minmax](https://user-images.githubusercontent.com/30294218/215982977-a9bf0806-ec88-4844-b6aa-e572cd29ac50.png)
+
 
  - vocal alerts for battery levels, 
  - vocal fence: max distance and min/max altitude alerts
