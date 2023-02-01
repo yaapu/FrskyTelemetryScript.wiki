@@ -1,4 +1,11 @@
  Thanks go to 
+ - [BFD Systems](https://www.bfdsystems.com/) (Horus version sponsor)
+ - [Harris Aerial](https://www.harrisaerial.com/) (Horus version sponsor)
+ - [Jumper](https://www.jumper.xyz) (Jumper T16 version sponsor)
+ - [Frsky](https://www.frsky-rc.com/) (Taranis X9D 2019 sponsor)
+ - [Radiomaster](https://www.radiomasterrc.com/) (TX16S sponsor)
+ - [TBS](https://www.team-blacksheep.com) (Crossfire version sponsor)
+ - [FlySKY](https://www.flysky-cn.com/) (El18 version sponsor)
  - Marco Robustini (X9D tester) 
  - Chris Rey (QX7 tester)
  - Alain Chartier (french sound files)
@@ -15,11 +22,4 @@
  - Paul Atherton [athertop](https://github.com/athertop) (X9D tester)
  - Eric Stockenstrom [zs6buj](https://github.com/zs6buj) (Horus and X9D tester)
  - [qba667](https://github.com/qba667) (NV14 support)
- - [BFD Systems](https://www.bfdsystems.com/) (Horus version sponsor)
- - [Harris Aerial](https://www.harrisaerial.com/) (Horus version sponsor)
- - [Jumper](https://www.jumper.xyz) (Jumper T16 version sponsor)
- - [Frsky](https://www.frsky-rc.com/) (Taranis X9D 2019 sponsor)
- - [Radiomaster](https://www.radiomasterrc.com/) (TX16S sponsor)
- - [TBS](https://www.team-blacksheep.com) (Crossfire version sponsor)
- - [FlySKY](https://www.flysky-cn.com/) (El18 version sponsor)
  - Craft&Theory for the passthrough protocol
