@@ -22,18 +22,7 @@ The correct folder structure for 212x64 black and white radios (X9D series) seri
 - /MODELS/yaapu/modelname_sensors.lua (optional)
 - /SCRIPTS/TELEMETRY/yaapu9.lua
 - /SCRIPTS/TELEMETRY/yaapu9.luac
-- /SCRIPTS/TELEMETRY/yaapu/alt9_view.luac
-- /SCRIPTS/TELEMETRY/yaapu/draw9.luac
-- /SCRIPTS/TELEMETRY/yaapu/hud9.luac
-- /SCRIPTS/TELEMETRY/yaapu/left9.luac
-- /SCRIPTS/TELEMETRY/yaapu/left9_m2f.luac
-- /SCRIPTS/TELEMETRY/yaapu/menu9.luac 
-- /SCRIPTS/TELEMETRY/yaapu/right9.luac 
-- /SCRIPTS/TELEMETRY/yaapu/copter.luac
-- /SCRIPTS/TELEMETRY/yaapu/copter_px4.luac
-- /SCRIPTS/TELEMETRY/yaapu/plane.luac
-- /SCRIPTS/TELEMETRY/yaapu/plane_px4.luac
-- /SCRIPTS/TELEMETRY/yaapu/rover.luac
+- /SCRIPTS/TELEMETRY/yaapu/*.luac
 - /SOUNDS/yaapu0/en
 - /SOUNDS/yaapu0/it
 - /SOUNDS/yaapu0/fr
@@ -45,18 +34,7 @@ For 128x64 black and white radios (QX7, X-Lite, etc) radios the correct folder s
 - /MODELS/yaapu/modelname_sensors.lua (optional)
 - /SCRIPTS/TELEMETRY/yaapu7.lua
 - /SCRIPTS/TELEMETRY/yaapu7.luac
-- /SCRIPTS/TELEMETRY/yaapu/alt7_view.luac
-- /SCRIPTS/TELEMETRY/yaapu/draw7.luac
-- /SCRIPTS/TELEMETRY/yaapu/hud7.luac
-- /SCRIPTS/TELEMETRY/yaapu/left7.luac
-- /SCRIPTS/TELEMETRY/yaapu/left7_m2f.luac
-- /SCRIPTS/TELEMETRY/yaapu/menu7.luac 
-- /SCRIPTS/TELEMETRY/yaapu/right7.luac 
-- /SCRIPTS/TELEMETRY/yaapu/copter.luac
-- /SCRIPTS/TELEMETRY/yaapu/copter_px4.luac
-- /SCRIPTS/TELEMETRY/yaapu/plane.luac
-- /SCRIPTS/TELEMETRY/yaapu/plane_px4.luac
-- /SCRIPTS/TELEMETRY/yaapu/rover.luac
+- /SCRIPTS/TELEMETRY/yaapu/*.luac
 - /SOUNDS/yaapu0/en
 - /SOUNDS/yaapu0/it
 - /SOUNDS/yaapu0/fr
