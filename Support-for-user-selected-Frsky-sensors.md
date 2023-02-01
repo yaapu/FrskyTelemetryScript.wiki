@@ -2,13 +2,17 @@ Version 1.8.0 and above adds support for up to 6 user selected frsky sensors to 
 
 **Note: These sensors must first be discovered in the OpenTX telemetry page.**
 
-### Horus radios
+### Color LCD radios
 
-User selected sensor values are displayed on an horizontal row, sensors are numbered from left to right 1 to 6
+User selected sensor values are displayed on an horizontal row, or as a right panel. sensors are numbered from left to right 1 to 6, from top to bottom 1 to 3.
+Horizontal sensor bar is automatically displayed if a sensor configuration file is found in the /WIDGETS/yaapu/cfg folder whereas the right panel must be enabled fromthe config menu.
 
-In the following screenshot the Widget is showing [kerojet engine sensors](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/kerojet_sensors.lua).
+Example of a sensor configuration file for the [kerojet engine sensors](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/SD/SCRIPTS/YAAPU/CFG/examples/kerojet_sensors.lua).
 
-![X10sensors_display](https://github.com/yaapu/FrskyTelemetryScript/blob/master/HORUS/IMAGES/x10sensors.png)
+![image](https://user-images.githubusercontent.com/30294218/215995708-489db0db-95c6-4f6e-8154-ee3e3603bb43.png)
+
+![image](https://user-images.githubusercontent.com/30294218/215995766-93dd0a32-1dcf-4fb7-b4ab-5710f1be98f0.png)
+
 
 Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
 
@@ -38,31 +42,47 @@ File syntax is quite easy
 local sensors = {
   -- Sensor 1
 [1]=  {
-    "Celm",   -- label
-    "Celm",     -- OpenTX sensor name
+    "Batt",   -- label
+    "VFAS",     -- OpenTX sensor name
     2,          -- precision: number of decimals 0,1,2
-    "Vmin",         -- label for unit of measure
+    "V",         -- label for unit of measure
     1,          -- multiplier if < 1 than divides
-    "-",        -- "+" track max values, "-" track min values with
-    1,          -- font size 1=small, 2=big
-    3.65,        -- warning level (nil is do not use feature)
-    3.30,        -- critical level (nil is do not use feature)
+    "+",        -- "+" track max values, "-" track min values with
+    2,          -- font size 1=small, 2=big
+    5,        -- warning level (nil is do not use feature)
+    10,        -- critical level (nil is do not use feature)
   },
 
   -- Sensor 2
 [2]=  {
-    "Celd",   -- label
-    "Celd",     -- OpenTX sensor name
-    2,          -- precision: number of decimals 0,1,2
-    "Vdelta",         -- label for unit of measure
-    1,          -- multiplier if < 1 than divides
-    "+",        -- "+" track max values, "-" track min values with
-    1,          -- font size 1=small, 2=big
-    0.2,        -- warning level (nil is do not use feature)
-    0.4,        -- critical level (nil is do not use feature)
-  }
-}
-...
+    "Curr", -- label
+    "CURR", -- OpenTX sensor name
+    1,      -- precision: number of decimals 0,1,2
+    "A",   -- label for unit of measure
+    1,      -- multiplier if < 1 than divides
+    "+",    -- "+" track max values, "-" track min values with
+    2,      -- font size 1=small, 2=big
+    100,     -- warning level
+    200,     -- critical level
+  },
+
+  -- Sensor 3
+[3]=  {
+    "Fuel", -- label
+    "Fuel", -- OpenTX sensor name
+    0,      -- precision: number of decimals 0,1,2
+    "%",    -- label for unit of measure
+    1,      -- multiplier if < 1 than divides
+    "-",    -- "+" track max values, "-" track min values
+    1,      -- font size 1=small, 2=big
+    50,     -- warning level
+    25,     -- critical level
+    true,   -- render as gauge
+    60,     -- gauge width
+    20,     -- gauge height
+    0,      -- gauge min value
+    100     -- gauge max value
+  },
 ------------------------------------------------------
 -- the script can optionally look up values here
 -- for each sensor and display the corresponding text instead
@@ -80,7 +100,7 @@ local sensors = {
 -- 
 local lookups = {
 }
-...  
+
 `````
 
 Chris Olson briefly explains this new feature in his [video](https://www.youtube.com/watch?v=sQmjwRXYWkc) 
