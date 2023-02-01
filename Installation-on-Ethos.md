@@ -8,12 +8,12 @@ Starting with version 1.0.0 beta1 the Widget can expose telemetry as LUA Sources
 
 # Installation steps
 
-Copy the contents of the [ETHOS/common/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/common/SD) folder to the root of your radio SD Card.
+Copy the contents of the [ETHOS/common/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS/common/SD) folder to the root of your radio SD Card.
 
 Next copy the radio specific files to your SD card:
-- For X20 radios copy [ETHOS/c800x480/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/c800x480/SD)
-- For X10 and X12 radios copy [ETHOS/c480x272/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/c480x272/SD)
-- For X18 radios copy [ETHOS/c480x320/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/dev/ETHOS/c480x320/SD)
+- For X20 radios copy [ETHOS/c800x480/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS/c800x480/SD)
+- For X10 and X12 radios copy [ETHOS/c480x272/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS/c480x272/SD)
+- For X18 radios copy [ETHOS/c480x320/SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/ETHOS/c480x320/SD)
 
 ![image](https://user-images.githubusercontent.com/30294218/194694455-d963e5d9-24c6-4daa-a6d2-f19a18cb69e0.png)
 
