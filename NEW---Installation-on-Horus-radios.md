@@ -1,1 +1,0 @@
-Installation on Horus radios

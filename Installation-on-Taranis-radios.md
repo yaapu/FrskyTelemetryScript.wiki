@@ -4,19 +4,19 @@
 
 ![luac_option](https://user-images.githubusercontent.com/30294218/59287407-e30d3f00-8c71-11e9-8e4a-f47b5cbc3ac7.png)
 
-* copy the contents of the [SD folder](https://github.com/yaapu/FrskyTelemetryScript/tree/master/TARANIS/SD) to your radio SD card
+Copy the contents of the [OTX_ETX/bw_common/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/bw_common/SD) folder to the root of your radio SD Card.
+
+Next copy the radio specific files. Based on your radio LCD resolution copy the contents of the relevant [/OTX_ETX/resolution/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/) folder to your radio SD Card.
+
+**Note: to find the correct resolution for your radio check the [Readme.md](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/readme.md) file**
+
 * go to the telemetry page on your radio and assign yaapu9 or yaapu7 to a telemetry screen of type "script", more info [here](http://ardupilot.org/copter/docs/common-frsky-telemetry.html#assigning-a-display-script-to-a-screen)
 
 ![image](https://user-images.githubusercontent.com/30294218/59289326-1225af80-8c76-11e9-9c39-cbb99ebec9c3.png)
 
-### Which files to use
-* For X9D/X9D+ and X9E radios use the yaapu9 script
-* For QX7 radios use the yaapu7 script
-* For X-Lite radios use the yaapu7
-
 The script is already compiled and only needs to be copied to your radio SD card. 
 
-The correct folder structure for X9 series is
+The correct folder structure for 212x64 black and white radios (X9D series) series is
 
 - /MODELS/yaapu/modelname.cfg
 - /MODELS/yaapu/modelname_sensors.lua (optional)
@@ -39,7 +39,7 @@ The correct folder structure for X9 series is
 - /SOUNDS/yaapu0/fr
 - /SOUNDS/yaapu0/de
  
-For QX7 and X-Lite radios the correct folder structure is
+For 128x64 black and white radios (QX7, X-Lite, etc) radios the correct folder structure is
 
 - /MODELS/yaapu/modelname.cfg
 - /MODELS/yaapu/modelname_sensors.lua (optional)

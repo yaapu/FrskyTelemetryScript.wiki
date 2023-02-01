@@ -16,11 +16,20 @@ simply overwrite the old version with the new one
 
 ![luac_option](https://user-images.githubusercontent.com/30294218/59287407-e30d3f00-8c71-11e9-8e4a-f47b5cbc3ac7.png)
 
-* Copy the contents of the /HORUS/SD folder to your radio SD Card.
+Copy the contents of the [OTX_ETX/color_common/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/color_common/SD) folder to the root of your radio SD Card.
 
-* Make sure you have the /WIDGETS/yaapu, /WIDGETS/yaapu/sounds, /WIDGETS/yaapu/cfg, /WIDGETS/yaapu/lib, /WIDGETS/yaapu/images folders.
+Next copy the radio specific files: based on your radio LCD resolution copy the contents of the relevant [/OTX_ETX/resolution/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/) folder to your radio SD Card.
 
-* For offline maps support you also need the /IMAGES/yaapu/maps folder, check below for more info
+**Note: to find the correct resolution for your radio check the [Readme.md](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/readme.md) file**
+
+* Make sure you have the following folders
+    * /WIDGETS/yaapu
+    * /WIDGETS/yaapu/sounds
+    * /WIDGETS/yaapu/cfg
+    * /WIDGETS/yaapu/lib
+    * /WIDGETS/yaapu/images
+
+* For offline maps support you also need the **/IMAGES/yaapu/maps** folder, check below for more info
 
 **Note: Power cycle the radio to clear widget caches!**
 
