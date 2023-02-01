@@ -16,7 +16,7 @@ Example of a sensor configuration file for the [kerojet engine sensors](https://
 
 Sensors are defined in a lua file in the \SCRIPTS\YAAPU\CFG folder.
 
-### Taranis Radios
+### BW LCD Radios
 
 User selected sensor values are displayed on an extra screen reachable by pressing [ENTER] from the status message history.
 
