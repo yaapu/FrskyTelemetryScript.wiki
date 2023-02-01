@@ -106,6 +106,6 @@ local lookups = {
 
 Chris Olson briefly explains this new feature in his [video](https://www.youtube.com/watch?v=sQmjwRXYWkc) 
 
-**Note** For this feature to work it's necessary to enable the luac (lua compiler) on your OpenTX firmware settings
+**Note** For this feature to work it's necessary to enable the luac (lua compiler) on your OpenTX firmware settings, no more necessary on newer OpenTX/EdgeTX versions
 
-![X7dual](https://github.com/yaapu/FrskyTelemetryScript/raw/master/TARANIS/IMAGES/luac.png)
+![luac](https://user-images.githubusercontent.com/30294218/215998380-25746d38-8ef7-4968-a399-b0d0c0fc269c.png)
