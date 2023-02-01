@@ -27,6 +27,7 @@
  - [GMAPCatcher Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/How-to-configure-the-Mapping-Widget)
  - [QGIS Maps configuration](https://github.com/yaapu/FrskyTelemetryScript/wiki/QGIS-Maps-configuration)
  - [Maps Zoom control](https://github.com/yaapu/FrskyTelemetryScript/wiki/Maps-Zoom-setup)
+ - [Plotting telemetry values on OpenTX/EdgeTX](https://github.com/yaapu/FrskyTelemetryScript/wiki/Plotting-telemetry-values-on-color-LCD-radios-running-EdgeTX-OpenTX)
  - [Configuration menu](https://github.com/yaapu/FrskyTelemetryScript/wiki/Configuration-menu)
  - [Sound files customization](https://github.com/yaapu/FrskyTelemetryScript/wiki/Sound-files-customization)
 
