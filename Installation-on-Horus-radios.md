@@ -20,7 +20,7 @@ Copy the contents of the [OTX_ETX/color_common/SD](https://github.com/yaapu/Frsk
 
 Next copy the radio specific files: based on your radio LCD resolution copy the contents of the relevant [/OTX_ETX/resolution/SD](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/) folder to your radio SD Card.
 
-**Note: to find the correct resolution for your radio check the [Readme.md](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/README.md) file**
+**Note: to find the correct resolution for your radio check the [README.md](https://github.com/yaapu/FrskyTelemetryScript/tree/master/OTX_ETX/README.md) file**
 
 * Make sure you have the following folders
     * /WIDGETS/yaapu
