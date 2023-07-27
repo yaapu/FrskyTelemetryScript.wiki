@@ -1,4 +1,4 @@
-**Note: Sensor discovery is optional, the script works fine without this extra step**
+**Note: The only extra REQUIRED sensor (apart from the RX/TX built in ones) is GPS, all other sensors are optional, the script works fine without them**
 
 The script exposes to OpenTX the following variables via the [setTelemetryValue()](https://opentx.gitbooks.io/opentx-2-2-lua-reference-guide/general/setTelemetryValue.html) function, this lets end users use them as regular sensors in OpenTX scripts and functions.
 
