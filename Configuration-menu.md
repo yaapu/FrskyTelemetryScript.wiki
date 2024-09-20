@@ -1,3 +1,8 @@
+To enter the configuration menu:
+- on bw lcd radios long press the menu key while the telemetry script is running or if there's no menu key launch the standalone "Yaapu Config" tool
+- on color LCD radios launch the "Yaapu Config" tool
+
+
 ![x10menu](https://user-images.githubusercontent.com/30294218/215982590-ab0b68cd-4111-4ae1-a499-2c6767fd05e2.png)
 
 ![x9dmenupag1](https://user-images.githubusercontent.com/30294218/215982732-4846f3f7-d83e-446b-9266-4801bd512e0b.png)
