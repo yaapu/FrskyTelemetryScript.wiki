@@ -1,5 +1,5 @@
 To enter the configuration menu:
-- on bw lcd radios long press the menu key while the telemetry script is running or if there's no menu key launch the standalone "Yaapu Config" tool
+- on bw lcd radios long press the menu key while the telemetry script is running **(on some radios the menu key might be missing, please launch the standalone "Yaapu Config" tool instead)**
 - on color LCD radios launch the "Yaapu Config" tool
 
 
