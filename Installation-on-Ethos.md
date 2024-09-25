@@ -1,6 +1,8 @@
 ## CRSF and ELRS support
 
-Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. While using Crossfire, ELRS or other lua configuration scripts the widget [needs to be paused](#how-to-pause-the-widget)
+Starting with Ethos 1.4.1 the widget also supports CRSF and ELRS. While using Crossfire, ELRS or other lua configuration scripts the widget [needs to be paused](#how-to-pause-the-widget).
+Widget version >= 1.2.0 supports automatic pausing while elrs and crsf scripts are running (requires latest lua)
+
 
 ## Expose telemetry as Ethos sources
 
