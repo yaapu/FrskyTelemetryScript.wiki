@@ -23,9 +23,10 @@ The widget exposes the following LUA Sources
 |Roll|
 |Pitch|
 
-The sources need to be "selected" from the "edit model" screen for each model you wish to use them with!
+The sources need to be "selected" from the "lua" screen for each model you wish to use them with!
 
-![image](https://user-images.githubusercontent.com/30294218/201524451-3d61a5b7-5810-4e67-9652-91e022f8e30c.png)
+![image](https://github.com/user-attachments/assets/0c93f81f-66b0-4696-8445-99a31a911de8)
+![image](https://github.com/user-attachments/assets/c9c35886-89a7-48db-b052-8ec0e42b7690)
 
 
 once selected they will be updated and available in other widgets/scripts/functions
