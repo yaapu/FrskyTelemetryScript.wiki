@@ -26,6 +26,6 @@ The widget supports multiple screen types, all of them require a full page widge
 4. HUD screnn 1 - dual battery layout
 5. map
 6. telemetry plotting page
-7. additional HUD screen 2 (like screen 1 but with customizable from menu)
-8. additional HUD screen 3 (like screen 1 but with customizable from menu)
+7. additional HUD screen 2 (like screen 1 but customizable from menu)
+8. additional HUD screen 3 (like screen 1 but customizable from menu)
 
