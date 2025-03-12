@@ -28,7 +28,8 @@ The CRSF/ELRS receiver can be wired to an ArduPilot FC in 2 ways:
 CRSF native telemetry is supported by OpenTX/EdgeTX as sensors, so users would normally have to discover and display them on widgets or telemetry pages.
 
 Passthrough over CRSF adds the same sensors as passthrough over S.Port.
-Please note that native CRSF telemetry will not be disabled by enabling passthrough.
+
+**Please note that native CRSF telemetry will be slowed down to save bandwidth for passthrough custom telemetry**
 
 **For CRSF support on Taranis and Horus class radios please use script version 1.9.5 or later**
 
